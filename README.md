@@ -34,7 +34,7 @@ IOP_projekt/
 | Nieformalny opis systemu | ✅ gotowe |
 | Diagram przypadków użycia | ✅ gotowe |
 | Diagram klas | ✅ gotowe |
-| Diagram czynności | ⬜ |
+| Diagram czynności | ✅ gotowe |
 | Diagram maszyny stanów | ⬜ |
 | Diagram sekwencji | ⬜ |
 | Diagram komunikacji | ⬜ |

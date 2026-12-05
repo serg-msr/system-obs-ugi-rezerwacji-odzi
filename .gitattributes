@@ -1,0 +1,13 @@
+# Текстові файли: однакові переноси рядків у всіх
+* text=auto
+*.java text eol=lf
+*.md   text eol=lf
+*.puml text eol=lf
+
+# Бінарні файли: Git не пробує їх мерджити чи міняти переноси рядків
+*.vpp  binary
+*.docx binary
+*.pptx binary
+*.pdf  binary
+*.png  binary
+*.jpg  binary

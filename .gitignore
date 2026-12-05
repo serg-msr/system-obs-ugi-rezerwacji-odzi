@@ -1,0 +1,54 @@
+# ============================================
+#  IOP projekt – System obsługi rezerwacji łodzi
+# ============================================
+
+# ---------- Visual Paradigm ----------
+# автоматичні бекапи (Projekt.vpp.bak_0001, ...)
+*.vpp.bak*
+*.bak_*
+# файл блокування, поки проєкт відкритий у VP
+*.vpp.lck
+*.lck
+# тимчасові файли VP
+*.vpp~
+*.vpp.tmp
+
+# ---------- Java: результати збірки ----------
+*.class
+*.log
+*.jar
+!**/lib/*.jar
+out/
+target/
+build/
+bin/
+.gradle/
+
+# ---------- IDE ----------
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+# Eclipse
+.classpath
+.project
+.settings/
+# VS Code
+.vscode/
+# NetBeans
+nbproject/private/
+
+# ---------- MS Office: тимчасові файли ----------
+~$*
+*.tmp
+~WRL*.tmp
+
+# ---------- Системне сміття ----------
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+# macOS
+.DS_Store

@@ -31,9 +31,9 @@ IOP_projekt/
 
 | Część | Status |
 |---|---|
-| A. Nieformalny opis systemu | ✅ gotowe |
-| Diagram przypadków użycia | ⏳ w trakcie |
-| Diagram klas | ⬜ |
+| Nieformalny opis systemu | ✅ gotowe |
+| Diagram przypadków użycia | ✅ gotowe |
+| Diagram klas | ✅ gotowe |
 | Diagram czynności | ⬜ |
 | Diagram maszyny stanów | ⬜ |
 | Diagram sekwencji | ⬜ |

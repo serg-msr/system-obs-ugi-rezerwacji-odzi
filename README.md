@@ -38,7 +38,7 @@ IOP_projekt/
 | Diagram maszyny stanów | ✅ gotowe |
 | Diagram sekwencji | ✅ gotowe |
 | Diagram komunikacji | ✅ gotowe |
-| Diagram czasowy | ⬜ |
+| Diagram czasowy | ✅ gotowe |
 | Diagram komponentów i wdrożenia | ⬜ |
 | Implementacja Java (min. 5 klas + symulacja „Rezerwacja łodzi”) | ⬜ |
 | Prezentacja | ⬜ |

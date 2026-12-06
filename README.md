@@ -35,7 +35,7 @@ IOP_projekt/
 | Diagram przypadków użycia | ✅ gotowe |
 | Diagram klas | ✅ gotowe |
 | Diagram czynności | ✅ gotowe |
-| Diagram maszyny stanów | ⬜ |
+| Diagram maszyny stanów | ✅ gotowe |
 | Diagram sekwencji | ⬜ |
 | Diagram komunikacji | ⬜ |
 | Diagram czasowy | ⬜ |

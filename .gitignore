@@ -3,17 +3,17 @@
 # ============================================
 
 # ---------- Visual Paradigm ----------
-# автоматичні бекапи (Projekt.vpp.bak_0001, ...)
+# automatyczne backupy (Projekt.vpp.bak_0001, ...)
 *.vpp.bak*
 *.bak_*
-# файл блокування, поки проєкт відкритий у VP
+# plik blokujący, gdy projekt jest otwarty w VP
 *.vpp.lck
 *.lck
-# тимчасові файли VP
+# tymczasowe pliki VP
 *.vpp~
 *.vpp.tmp
 
-# ---------- Java: результати збірки ----------
+# ---------- Java: wyniki zbiórki ----------
 *.class
 *.log
 *.jar
@@ -39,12 +39,12 @@ bin/
 # NetBeans
 nbproject/private/
 
-# ---------- MS Office: тимчасові файли ----------
+# ---------- MS Office: pliki tymczasowe ----------
 ~$*
 *.tmp
 ~WRL*.tmp
 
-# ---------- Системне сміття ----------
+# ---------- Systemowe pliki tymczasowe ----------
 # Windows
 Thumbs.db
 ehthumbs.db

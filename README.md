@@ -39,7 +39,7 @@ IOP_projekt/
 | Diagram sekwencji | ✅ gotowe |
 | Diagram komunikacji | ✅ gotowe |
 | Diagram czasowy | ✅ gotowe |
-| Diagram komponentów i wdrożenia | ⬜ |
+| Diagram komponentów i wdrożenia | ✅ gotowe |
 | Implementacja Java (min. 5 klas + symulacja „Rezerwacja łodzi”) | ⬜ |
 | Prezentacja | ⬜ |
 

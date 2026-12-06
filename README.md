@@ -36,7 +36,7 @@ IOP_projekt/
 | Diagram klas | ✅ gotowe |
 | Diagram czynności | ✅ gotowe |
 | Diagram maszyny stanów | ✅ gotowe |
-| Diagram sekwencji | ⬜ |
+| Diagram sekwencji | ✅ gotowe |
 | Diagram komunikacji | ⬜ |
 | Diagram czasowy | ⬜ |
 | Diagram komponentów i wdrożenia | ⬜ |
